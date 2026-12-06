@@ -1,5 +1,5 @@
 # In-class Assignment 3 (Individual): Introduction to Jenkins
-**AD / SPRINT 3 — Fall 2026**
+**AmirDirin / SPRINT 3 — Fall 2026**
 
 > **Note:** The in-class assignments are compulsory for completing both the sprint implementation and the overall project. Failure to complete the in-class assignments will result in losing the implementation part of your sprint tasks and, consequently, your overall course grade. This will cause you to fail the course if your total points do not reach the required threshold of 2 points.
 
