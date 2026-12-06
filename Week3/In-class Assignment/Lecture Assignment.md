@@ -1,6 +1,6 @@
 # In-class Assignment 1 (Individual): JUnit Testing in IntelliJ
 
-**AD / SPRINT 2**
+**AmirDirin / SPRINT 2**
 
 > **Note:** The in-class assignments are compulsory for completing both the sprint implementation and the overall project. Failure to complete the in-class assignments will result in losing the implementation part of your sprint tasks and, consequently, your overall course grade. This will cause you to fail the course if your total points do not reach the required threshold of 2 points.
 
