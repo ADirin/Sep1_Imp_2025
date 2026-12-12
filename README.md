@@ -103,3 +103,126 @@ flowchart LR
     
 
 ```
+
+# Backlog
+
+```mermaid
+mindmap
+  root((Backlog))
+    Sprint 1
+      Sprint Plan
+        Goals, tasks & owners
+      Week 1: Software Engineering Basics
+        → Prepare GitHub repository & Trello board
+        → Plan Sprint 1 tasks
+      Week 2: DevOps Fundamentals
+      Sprint Feedback Report
+        Sprint 1 Review submitted Week 3
+        What went well
+        What to improve
+        Action items for next sprint
+    Sprint 2
+      Sprint Plan
+        Goals, tasks & owners
+      Week 3: Dependency Management & Unit Testing
+        → Plan Sprint 2 tasks
+      Week 4: Coverage Code
+        → Plan Sprint 2 tasks
+      Sprint Feedback Report
+        Sprint 2 Review submitted Week 5
+        What went well
+        What to improve
+        Action items for next sprint
+    Sprint 3
+      Sprint Plan
+        Goals, tasks & owners
+      Week 5: CI with Jenkins
+        → Plan Sprint 3 tasks
+      Week 6: Docker & Containerization
+        → Plan Sprint 3 tasks
+      Sprint Feedback Report
+        Sprint 3 Review submitted Week 7
+        What went well
+        What to improve
+        Action items for next sprint
+    Sprint 4
+      Sprint Plan
+        Goals, tasks & owners
+      Week 7: SecDevOps
+        → Plan Sprint 4 tasks
+      Week 8: Final Project Presentation
+        → Plan Sprint 4 tasks
+      Sprint Feedback Report
+        Sprint 4 Final Project submitted
+        What went well
+        What to improve
+        Lessons learned for the course
+```
+
+## Sprint 1
+
+### Sprint Plan
+- Goals, tasks & owners
+
+### Week 1: Software Engineering Basics
+- → Prepare GitHub repository & Trello board
+- → Plan Sprint 1 tasks
+
+### Week 2: DevOps Fundamentals
+
+### Sprint Feedback Report
+- [ ] Sprint 1 Review submitted Week 3
+- What went well
+- What to improve
+- Action items for next sprint
+
+## Sprint 2
+
+### Sprint Plan
+- Goals, tasks & owners
+
+### Week 3: Dependency Management & Unit Testing
+- → Plan Sprint 2 tasks
+
+### Week 4: Coverage Code
+- → Plan Sprint 2 tasks
+
+### Sprint Feedback Report
+- [ ] Sprint 2 Review submitted Week 5
+- What went well
+- What to improve
+- Action items for next sprint
+
+## Sprint 3
+
+### Sprint Plan
+- Goals, tasks & owners
+
+### Week 5: CI with Jenkins
+- → Plan Sprint 3 tasks
+
+### Week 6: Docker & Containerization
+- → Plan Sprint 3 tasks
+
+### Sprint Feedback Report
+- [ ] Sprint 3 Review submitted Week 7
+- What went well
+- What to improve
+- Action items for next sprint
+
+## Sprint 4
+
+### Sprint Plan
+- Goals, tasks & owners
+
+### Week 7: SecDevOps
+- → Plan Sprint 4 tasks
+
+### Week 8: Final Project Presentation
+- → Plan Sprint 4 tasks
+
+### Sprint Feedback Report
+- [ ] Sprint 4 Final Project submitted
+- What went well
+- What to improve
+- Lessons learned for the course
