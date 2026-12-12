@@ -4,7 +4,8 @@ This course introduces students to foundational software engineering principles 
 
 The course covers dependency management, version control, automated testing, continuous integration, containerization, and secure DevOps practices. Learning is reinforced through hands-on in-class assignments and a team-based project, culminating in a final project presentation and evaluation. This structure ensures continuous feedback, iterative improvement, and alignment between technical skills, agile processes, and collaborative software development.
 
-(Course backlog)[/Images/backlog.png]
+(Course backlog)[Images/backlog.png]
+
 ```mermaid
 graph TD
     A[Week 1: Software Engineering Foundations] --> B[Week 2: DevOps Fundamentals]
